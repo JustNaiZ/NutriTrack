@@ -1,3 +1,182 @@
 <resources>
+    <!-- App & Core -->
     <string name="app_name">NutriTrack</string>
+
+    <!-- Navigation -->
+    <string name="title_calendar">Календарь</string>
+    <string name="title_diary">Дневник</string>
+    <string name="title_articles">Статьи</string>
+    <string name="title_profile">Профиль</string>
+    <string name="back">Назад</string>
+
+    <!-- Common Actions -->
+    <string name="add">Добавить</string>
+    <string name="save">Сохранить</string>
+    <string name="edit">Изменить</string>
+    <string name="delete">Удалить</string>
+    <string name="remove">Убрать</string>
+    <string name="read_more">Читать далее</string>
+
+    <!-- Calendar Fragment -->
+    <string name="calendar">Календарь</string>
+    <string name="selected_date">Выбранная дата: %s</string>
+    <string name="total_calories">Всего калорий: %d ккал</string>
+    <string name="total_water" formatted="false">Воды выпито: %d мл</string>
+    <string name="tap_to_select">Нажмите на дату для выбора</string>
+    <string name="daily_summary">Обзор дня</string>
+    <string name="go_to_diary">Перейти в дневник</string>
+    <string name="selected_day">Выбрано: %s</string>
+    <string name="yesterday">Вчера</string>
+    <string name="tomorrow">Завтра</string>
+
+    <!-- Diary Fragment -->
+    <string name="diary">Дневник</string>
+    <string name="today_date">Сегодня, %s</string>
+    <string name="meals">Приемы пищи</string>
+    <string name="breakfast">Завтрак</string>
+    <string name="lunch">Обед</string>
+    <string name="dinner">Ужин</string>
+    <string name="snacks">Перекусы</string>
+    <string name="summary">Сводка:</string>
+    <string name="calories_progress">%1$d из %2$d ккал</string>
+    <string name="calories_progress_simple" formatted="false">%1$d/%2$d ккал</string>
+    <string name="total_calories_consumed">Всего калорий: %d ккал</string>
+    <string name="calories_left">Осталось калорий: %d</string>
+    <string name="daily_calorie_limit">Дневной лимит: %d ккал</string>
+    <string name="calories_consumed">Съедено калорий: %d</string>
+
+    <!-- Water Tracker -->
+    <string name="water_tracker">Трекер воды</string>
+    <string name="water_progress" formatted="false">%d/%d мл</string>
+    <string name="enter_water_amount">Введите мл</string>
+    <string name="water_added">Добавлено</string>
+    <string name="water_removed">Убрано</string>
+    <string name="ml">мл</string>
+    <string name="cannot_remove_more_than_consumed">Нельзя убрать больше, чем выпито</string>
+    <string name="enter_valid_amount">Введите корректное количество</string>
+
+    <!-- Macronutrients -->
+    <string name="protein_total">Б: %.1fг</string>
+    <string name="fat_total">Ж: %.1fг</string>
+    <string name="carbs_total">У: %.1fг</string>
+    <string name="calories_short">ккал</string>
+    <string name="protein_short">Б</string>
+    <string name="fat_short">Ж</string>
+    <string name="carbs_short">У</string>
+    <string name="macros_format" formatted="false">%s: %.1fг</string>
+    <string name="weight_format">%dг</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile">Профиль</string>
+    <string name="my_goals">Мои цели</string>
+    <string name="username">Имя пользователя</string>
+    <string name="age">Возраст</string>
+    <string name="current_weight">Текущий вес: %.1f кг</string>
+    <string name="target_weight">Целевой вес: %.1f кг</string>
+    <string name="height_display">Рост: %.0f см</string>
+    <string name="gender_display">Пол: %s</string>
+    <string name="activity_level">Уровень активности: %s</string>
+    <string name="goal_display">Цель: %s</string>
+    <string name="daily_calorie_goal">Дневная цель: %d ккал</string>
+    <string name="age_display">Возраст: %d лет</string>
+    <string name="edit_goals">Изменить цели</string>
+    <string name="weight_progress">Прогресс веса</string>
+    <string name="enter_username">Введите имя</string>
+    <string name="years_old">лет</string>
+
+    <!-- Change Profile Fragment -->
+    <string name="change_profile">Изменить профиль</string>
+    <string name="height">Рост (см)</string>
+    <string name="gender">Пол</string>
+    <string name="activity_level_label">Уровень активности</string>
+    <string name="goal">Цель</string>
+    <string name="recommended_calories">Рекомендуемая норма: %d ккал/день</string>
+    <string name="male">Мужской</string>
+    <string name="female">Женский</string>
+
+    <!-- Activity Levels -->
+    <string name="activity_sedentary">Сидячий образ жизни (мало активности)</string>
+    <string name="activity_light">Легкая активность (1-3 тренировки в неделю)</string>
+    <string name="activity_moderate">Умеренная активность (3-5 тренировок в неделю)</string>
+    <string name="activity_high">Высокая активность (6-7 тренировок в неделю)</string>
+    <string name="activity_very_high">Очень высокая активность (профессиональные спортсмены)</string>
+
+    <!-- Goals -->
+    <string name="goal_lose_weight">Похудение</string>
+    <string name="goal_maintain_weight">Поддержание веса</string>
+    <string name="goal_gain_weight">Набор массы</string>
+    <string name="goal_lose">Похудение</string>
+    <string name="goal_maintain">Поддержание веса</string>
+    <string name="goal_gain">Набор массы</string>
+
+    <!-- Articles Fragment -->
+    <string name="articles">Статьи</string>
+    <string name="article_breakfast_title">Идеи полезных завтраков</string>
+    <string name="article_breakfast_desc">Начните свой день с этих питательных вариантов завтрака</string>
+    <string name="article_workout_title">Тренировки дома</string>
+    <string name="article_workout_desc">Эффективные тренировки, которые можно делать дома без оборудования</string>
+    <string name="article_recipe_title">Низкокалорийные рецепты</string>
+    <string name="article_recipe_desc">Вкусные блюда менее 400 калорий</string>
+    <string name="read_more_article">Читать далее</string>
+
+    <!-- Article Detail Fragment -->
+    <string name="article">Статья</string>
+    <string name="article_content">Содержание статьи</string>
+
+    <!-- Products Management -->
+    <string name="title_products">Продукты</string>
+    <string name="create_product">Создать продукт</string>
+    <string name="create_product_title">Создание продукта</string>
+    <string name="added_products">Добавленные продукты</string>
+    <string name="no_products">Нет продуктов</string>
+    <string name="product_name">Название продукта</string>
+    <string name="enter_name">Введите название</string>
+    <string name="calories">Калории</string>
+    <string name="protein">Белки</string>
+    <string name="fat">Жиры</string>
+    <string name="carbs">Углеводы</string>
+    <string name="weight">Вес</string>
+    <string name="weight_display">%dг</string>
+    <string name="save_changes">Сохранить изменения</string>
+    <string name="product_created">Продукт создан</string>
+    <string name="product_updated">Продукт обновлен</string>
+    <string name="deleted">удален</string>
+
+    <!-- Product Creation -->
+    <string name="product_data_per_100g">Данные продукта в 100 г:</string>
+    <string name="full_portion">Полная порция</string>
+    <string name="portion">Порция</string>
+    <string name="grams">г</string>
+    <string name="milliliters">мл</string>
+    <string name="unit">Единица</string>
+    <string name="select_unit">Выберите единицу</string>
+    <string name="calories_cannot_be_negative">Калории не могут быть отрицательными</string>
+
+    <!-- Meal Products -->
+    <string name="breakfast_products">Продукты для завтрака</string>
+    <string name="lunch_products">Продукты для обеда</string>
+    <string name="dinner_products">Продукты для ужина</string>
+    <string name="snacks_products">Продукты для перекуса</string>
+    <string name="add_food">Добавить еду</string>
+
+    <!-- Language Settings -->
+    <string name="language">Язык</string>
+    <string name="english">Английский</string>
+    <string name="russian">Русский</string>
+    <string name="restart_message">Перезапустите приложение после смены языка</string>
+    <string name="restart_app">Перезапустить приложение</string>
+
+    <!-- Validation & Messages -->
+    <string name="error_enter_name">Введите имя</string>
+    <string name="error_enter_valid_weight">Введите корректный вес</string>
+    <string name="error_enter_valid_target_weight">Введите корректный целевой вес</string>
+    <string name="error_enter_valid_age">Введите корректный возраст</string>
+    <string name="error_enter_valid_height">Введите корректный рост</string>
+    <string name="enter_data_for_calculation">Введите данные для расчета</string>
+    <string name="profile_updated_successfully">Профиль успешно обновлен</string>
+
+    <!-- Article Contents -->
+    <string name="article_breakfast_content">Здоровый завтрак - это основа продуктивного дня!\n\nСоветы для полезного завтрака:\n\n• Включайте белки (яйца, творог, йогурт)\n• Добавляйте сложные углеводы (овсянка, цельнозерновой хлеб)\n• Не забывайте о фруктах и овощах\n• Пейте достаточно воды\n\nПример идеального завтрака: овсяная каша с ягодами и орехами.</string>
+    <string name="article_workout_content">Эффективные тренировки дома без оборудования.\n\nБазовые упражнения:\n\n • Приседания - 3 подхода по 15 повторений\n • Отжимания - 3 подхода по 10-12 повторений\n • Планка - 3 подхода по 30-60 секунд\n • Выпады - 3 подхода по 12 повторений на каждую ногу\n\nТренируйтесь 3-4 раза в неделю для лучших результатов!</string>
+    <string name="article_recipe_content">Низкокалорийные рецепты для здорового питания.\n\nПростые правила:\n\n • Используйте больше овощей\n • Выбирайте нежирные белки\n • Готовьте на пару или запекайте\n • Контролируйте порции\n\nПопробуйте салат с куриной грудкой и овощами - всего 250 ккал!</string>
 </resources>

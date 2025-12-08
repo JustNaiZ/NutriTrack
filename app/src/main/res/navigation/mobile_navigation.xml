@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_calendar">
+
+    <fragment
+        android:id="@+id/navigation_calendar"
+        android:name="com.justnaiz.project_trmp_1.calendar.CalendarFragment"
+        android:label="@string/title_calendar"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_diary"
+        android:name="com.justnaiz.project_trmp_1.diary.DiaryFragment"
+        android:label="@string/title_diary"
+        tools:layout="@layout/fragment_diary">
+        <argument
+            android:name="selected_date"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_articles"
+        android:name="com.justnaiz.project_trmp_1.articles.ArticlesFragment"
+        android:label="@string/title_articles"
+        tools:layout="@layout/fragment_articles" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.justnaiz.project_trmp_1.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_create_product"
+        android:name="com.justnaiz.project_trmp_1.diary.products.CreateProductFragment"
+        android:label="Создание продукта" />
+
+    <fragment
+        android:id="@+id/navigation_article_detail"
+        android:name="com.justnaiz.project_trmp_1.articles.ArticleDetailFragment"
+        android:label="Статья" />
+
+    <fragment
+        android:id="@+id/navigation_change_profile"
+        android:name="com.justnaiz.project_trmp_1.profile.ChangeProfileFragment"
+        android:label="Изменение профиля" />
+
+    <fragment
+        android:id="@+id/navigation_meal_products"
+        android:name="com.justnaiz.project_trmp_1.diary.products.MealProductsFragment"
+        android:label="Продукты приема пищи">
+        <argument
+            android:name="meal_type"
+            app:argType="string" />
+        <argument
+            android:name="current_date"
+            app:argType="string" />
+    </fragment>
+
+</navigation>

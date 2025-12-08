@@ -1,3 +1,182 @@
 <resources>
+    <!-- App & Core -->
     <string name="app_name">NutriTrack</string>
+
+    <!-- Navigation -->
+    <string name="title_calendar">Calendar</string>
+    <string name="title_diary">Diary</string>
+    <string name="title_articles">Articles</string>
+    <string name="title_profile">Profile</string>
+    <string name="back">Back</string>
+
+    <!-- Common Actions -->
+    <string name="add">Add</string>
+    <string name="save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="remove">Remove</string>
+    <string name="read_more">Read More</string>
+
+    <!-- Calendar Fragment -->
+    <string name="calendar">Calendar</string>
+    <string name="selected_date">Selected date: %s</string>
+    <string name="total_calories">Total calories: %d kcal</string>
+    <string name="total_water" formatted="false">Water consumed: %d ml</string>
+    <string name="tap_to_select">Tap on a date to select</string>
+    <string name="daily_summary">Daily Review</string>
+    <string name="go_to_diary">Go to Diary</string>
+    <string name="selected_day">Selected: %s</string>
+    <string name="yesterday">Yesterday</string>
+    <string name="tomorrow">Tomorrow</string>
+
+    <!-- Diary Fragment -->
+    <string name="diary">Diary</string>
+    <string name="today_date">Today, %s</string>
+    <string name="meals">Meals</string>
+    <string name="breakfast">Breakfast</string>
+    <string name="lunch">Lunch</string>
+    <string name="dinner">Dinner</string>
+    <string name="snacks">Snacks</string>
+    <string name="summary">Summary:</string>
+    <string name="calories_progress">%1$d of %2$d kcal</string>
+    <string name="calories_progress_simple" formatted="false">%1$d/%2$d kcal</string>
+    <string name="total_calories_consumed">Total calories: %d kcal</string>
+    <string name="calories_left">Calories left: %d</string>
+    <string name="daily_calorie_limit">Daily limit: %d kcal</string>
+    <string name="calories_consumed">Calories consumed: %d</string>
+
+    <!-- Water Tracker -->
+    <string name="water_tracker">Water Tracker</string>
+    <string name="water_progress" formatted="false">%d/%d ml</string>
+    <string name="enter_water_amount">Enter ml</string>
+    <string name="water_added">Added</string>
+    <string name="water_removed">Removed</string>
+    <string name="ml">ml</string>
+    <string name="cannot_remove_more_than_consumed">Cannot remove more than consumed</string>
+    <string name="enter_valid_amount">Enter valid amount</string>
+
+    <!-- Macronutrients -->
+    <string name="protein_total">P: %.1fg</string>
+    <string name="fat_total">F: %.1fg</string>
+    <string name="carbs_total">C: %.1fg</string>
+    <string name="calories_short">kcal</string>
+    <string name="protein_short">P</string>
+    <string name="fat_short">F</string>
+    <string name="carbs_short">C</string>
+    <string name="macros_format" formatted="false">%s: %.1fg</string>
+    <string name="weight_format">%dg</string>
+
+    <!-- Profile Fragment -->
+    <string name="profile">Profile</string>
+    <string name="my_goals">My Goals</string>
+    <string name="username">Username</string>
+    <string name="age">Age</string>
+    <string name="current_weight">Current Weight: %.1f kg</string>
+    <string name="target_weight">Target Weight: %.1f kg</string>
+    <string name="height_display">Height: %.0f cm</string>
+    <string name="gender_display">Gender: %s</string>
+    <string name="activity_level">Activity Level: %s</string>
+    <string name="goal_display">Goal: %s</string>
+    <string name="daily_calorie_goal">Daily Calorie Goal: %d kcal</string>
+    <string name="age_display">Age: %d years</string>
+    <string name="edit_goals">Edit Goals</string>
+    <string name="weight_progress">Weight Progress</string>
+    <string name="enter_username">Enter username</string>
+    <string name="years_old">years old</string>
+
+    <!-- Change Profile Fragment -->
+    <string name="change_profile">Change Profile</string>
+    <string name="height">Height (cm)</string>
+    <string name="gender">Gender</string>
+    <string name="activity_level_label">Activity Level</string>
+    <string name="goal">Goal</string>
+    <string name="recommended_calories">Recommended intake: %d kcal/day</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+
+    <!-- Activity Levels -->
+    <string name="activity_sedentary">Sedentary lifestyle (little activity)</string>
+    <string name="activity_light">Light activity (1-3 workouts per week)</string>
+    <string name="activity_moderate">Moderate activity (3-5 workouts per week)</string>
+    <string name="activity_high">High activity (6-7 workouts per week)</string>
+    <string name="activity_very_high">Very high activity (professional athletes)</string>
+
+    <!-- Goals -->
+    <string name="goal_lose_weight">Weight loss</string>
+    <string name="goal_maintain_weight">Weight maintenance</string>
+    <string name="goal_gain_weight">Weight gain</string>
+    <string name="goal_lose">Weight loss</string>
+    <string name="goal_maintain">Weight maintenance</string>
+    <string name="goal_gain">Weight gain</string>
+
+    <!-- Articles Fragment -->
+    <string name="articles">Articles</string>
+    <string name="article_breakfast_title">Healthy Breakfast Ideas</string>
+    <string name="article_breakfast_desc">Start your day with these nutritious breakfast options</string>
+    <string name="article_workout_title">Home Workouts</string>
+    <string name="article_workout_desc">Effective workouts you can do at home without equipment</string>
+    <string name="article_recipe_title">Low-Calorie Recipes</string>
+    <string name="article_recipe_desc">Delicious meals under 400 calories</string>
+    <string name="read_more_article">Read More</string>
+
+    <!-- Article Detail Fragment -->
+    <string name="article">Article</string>
+    <string name="article_content">Article Content</string>
+
+    <!-- Products Management -->
+    <string name="title_products">Products</string>
+    <string name="create_product">Create Product</string>
+    <string name="create_product_title">Create Product</string>
+    <string name="added_products">Added Products</string>
+    <string name="no_products">No Products</string>
+    <string name="product_name">Product Name</string>
+    <string name="enter_name">Enter name</string>
+    <string name="calories">Calories</string>
+    <string name="protein">Protein</string>
+    <string name="fat">Fat</string>
+    <string name="carbs">Carbs</string>
+    <string name="weight">Weight</string>
+    <string name="weight_display">%dg</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="product_created">Product created</string>
+    <string name="product_updated">Product updated</string>
+    <string name="deleted">deleted</string>
+
+    <!-- Product Creation -->
+    <string name="product_data_per_100g">Product data per 100g:</string>
+    <string name="full_portion">Full portion</string>
+    <string name="portion">Portion</string>
+    <string name="grams">g</string>
+    <string name="milliliters">ml</string>
+    <string name="unit">Unit</string>
+    <string name="select_unit">Select unit</string>
+    <string name="calories_cannot_be_negative">Calories cannot be negative</string>
+
+    <!-- Meal Products -->
+    <string name="breakfast_products">Breakfast Products</string>
+    <string name="lunch_products">Lunch Products</string>
+    <string name="dinner_products">Dinner Products</string>
+    <string name="snacks_products">Snacks Products</string>
+    <string name="add_food">Add Food</string>
+
+    <!-- Language Settings -->
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="russian">Russian</string>
+    <string name="restart_message">Please restart the app after changing language</string>
+    <string name="restart_app">Restart App</string>
+
+    <!-- Validation & Messages -->
+    <string name="error_enter_name">Enter name</string>
+    <string name="error_enter_valid_weight">Enter valid weight</string>
+    <string name="error_enter_valid_target_weight">Enter valid target weight</string>
+    <string name="error_enter_valid_age">Enter valid age</string>
+    <string name="error_enter_valid_height">Enter valid height</string>
+    <string name="enter_data_for_calculation">Enter data for calculation</string>
+    <string name="profile_updated_successfully">Profile updated successfully</string>
+
+    <!-- Article Contents -->
+    <string name="article_breakfast_content">A healthy breakfast is the foundation of a productive day!\n\nTips for a healthy breakfast:\n\n• Include proteins (eggs, cottage cheese, yogurt)\n• Add complex carbohydrates (oatmeal, whole grain bread)\n• Don\'t forget fruits and vegetables\n• Drink enough water\n\nExample of a perfect breakfast: oatmeal with berries and nuts.</string>
+    <string name="article_workout_content">Effective home workouts without equipment.\n\nBasic exercises:\n\n • Squats - 3 sets of 15 reps\n • Push-ups - 3 sets of 10-12 reps\n • Plank - 3 sets of 30-60 seconds\n • Lunges - 3 sets of 12 reps per leg\n\nTrain 3-4 times a week for best results!</string>
+    <string name="article_recipe_content">Low-calorie recipes for healthy eating.\n\nSimple rules:\n\n • Use more vegetables\n • Choose lean proteins\n • Steam or bake\n • Control portions\n\nTry chicken breast salad with vegetables - only 250 kcal!</string>
 </resources>
