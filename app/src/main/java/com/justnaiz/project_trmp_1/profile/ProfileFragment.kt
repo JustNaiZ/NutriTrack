@@ -12,9 +12,12 @@ import android.widget.TextView
 import androidx.appcompat.widget.SwitchCompat
 import androidx.fragment.app.Fragment
 import androidx.navigation.fragment.findNavController
+import java.util.*
+import android.widget.RadioGroup
+import android.widget.RadioButton
+import androidx.appcompat.app.AppCompatDelegate
 import com.justnaiz.project_trmp_1.DataManager
 import com.justnaiz.project_trmp_1.R
-import java.util.*
 
 class ProfileFragment : Fragment() {
 
@@ -49,6 +52,7 @@ class ProfileFragment : Fragment() {
         setupButtonListeners(view)
 
         setupLanguageSwitch(view)
+        setupThemeSelector(view)
     }
 
     private fun setupButtonListeners(view: View) {
@@ -150,5 +154,34 @@ class ProfileFragment : Fragment() {
         val sharedPreferences = context.getSharedPreferences("AppSettings", Context.MODE_PRIVATE)
         val savedLanguage = sharedPreferences.getString("app_language", "ru")
         return Locale(savedLanguage ?: "ru")
+    }
+
+    private fun setupThemeSelector(view: View) {
+        val radioLight = view.findViewById<RadioButton>(R.id.radioLight)
+        val radioDark = view.findViewById<RadioButton>(R.id.radioDark)
+        val btnApplyTheme = view.findViewById<Button>(R.id.btnApplyTheme)
+
+        val sharedPreferences = requireContext()
+            .getSharedPreferences("AppSettings", Context.MODE_PRIVATE)
+        val savedTheme = sharedPreferences.getString("app_theme", "light") ?: "light"
+
+        if (savedTheme == "dark") {
+            radioDark.isChecked = true
+        } else {
+            radioLight.isChecked = true
+        }
+
+        btnApplyTheme.setOnClickListener {
+            val selectedTheme = if (radioDark.isChecked) "dark" else "light"
+            sharedPreferences.edit().putString("app_theme", selectedTheme).apply()
+
+            if (selectedTheme == "dark") {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
+            } else {
+                AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO)
+            }
+
+            requireActivity().recreate()
+        }
     }
 }

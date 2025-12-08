@@ -3,11 +3,38 @@
         <item name="colorPrimary">@color/green_primary</item>
         <item name="colorPrimaryVariant">@color/green_dark</item>
         <item name="colorOnPrimary">@color/white</item>
-        <item name="colorSecondary">@color/orange_accent</item>
+        <item name="colorSecondary">@color/text_secondary</item>
         <item name="colorSecondaryVariant">@color/orange_dark</item>
         <item name="colorOnSecondary">@color/white</item>
         <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
         <item name="android:windowBackground">@color/white</item>
+
+        <item name="colorSurface">@color/background_gray</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+
+        <item name="colorSecondaryContainer">#424242</item>
+    </style>
+
+    <style name="Theme.ProfileFragment" parent="Theme.NutriTrack">
+        <item name="colorPrimary">@color/green_primary</item>
+        <item name="colorOnPrimary">@color/white</item>
+    </style>
+
+    <style name="CalendarTheme" parent="android:Theme.Material.Light">
+        <item name="android:colorAccent">@color/calendar_color</item>
+        <item name="android:colorControlActivated">#DC143C</item>
+        <item name="android:colorControlHighlight">#20000000</item>
+        <item name="android:textColorPrimary">@color/calendar_color</item>
+        <item name="android:textColorSecondary">@color/calendar_color</item>
+        <item name="android:textColorTertiary">@color/calendar_color</item>
+        <item name="android:selectableItemBackground">@drawable/calendar_selector</item>
+        <item name="android:selectableItemBackgroundBorderless">@drawable/calendar_selector</item>
+    </style>
+
+    <style name="CardViewLight" parent="CardView">
+        <item name="cardBackgroundColor">@color/background_gray</item>
+        <item name="cardElevation">4dp</item>
+        <item name="cardCornerRadius">12dp</item>
     </style>
 
     <style name="PrimaryButton" parent="Widget.Material3.Button">
@@ -20,18 +47,6 @@
         <item name="backgroundTint">@color/button_color</item>
         <item name="android:textColor">@color/white</item>
         <item name="cornerRadius">12dp</item>
-    </style>
-
-    <style name="CalendarTheme" parent="android:Theme.Material.Light">
-        <item name="android:colorAccent">@color/calendar_color</item>
-        <item name="android:colorControlActivated">#DC143C</item>
-        <item name="android:colorControlHighlight">#20000000</item>
-        <item name="android:textColorPrimary">@color/calendar_color</item>
-        <item name="android:textColorSecondary">@color/calendar_color</item>
-        <item name="android:textColorTertiary">@color/calendar_color</item>
-
-        <item name="android:selectableItemBackground">@drawable/calendar_selector</item>
-        <item name="android:selectableItemBackgroundBorderless">@drawable/calendar_selector</item>
     </style>
 
 </resources>

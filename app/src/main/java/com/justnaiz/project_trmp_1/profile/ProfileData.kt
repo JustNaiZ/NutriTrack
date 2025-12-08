@@ -25,6 +25,7 @@ data class ProfileData(
                 10 * currentWeight + 6.25 * height - 5 * age - 161
             }
             else -> {
+                // По умолчанию
                 10 * currentWeight + 6.25 * height - 5 * age + 5
             }
         }

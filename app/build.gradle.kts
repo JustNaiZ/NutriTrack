@@ -50,12 +50,10 @@ dependencies {
     implementation(libs.androidx.navigation.ui.ktx)
     implementation(libs.androidx.navigation.fragment)
 
-    implementation("androidx.cardview:cardview:1.0.0")
-    implementation("androidx.recyclerview:recyclerview:1.3.0")
-    implementation("com.google.code.gson:gson:2.10.1")
+    implementation(libs.androidx.cardview)
+    implementation(libs.androidx.recyclerview)
 
-    //implementation(libs.androidx.cardview)
-    //implementation(libs.androidx.recyclerview)
+    implementation(libs.gson)
 
     testImplementation(libs.junit)
     androidTestImplementation(libs.androidx.junit)
