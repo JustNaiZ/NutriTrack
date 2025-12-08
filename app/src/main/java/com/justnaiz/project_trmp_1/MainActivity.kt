@@ -5,6 +5,7 @@ import android.content.res.Configuration
 import android.content.res.Resources
 import android.os.Bundle
 import androidx.appcompat.app.AppCompatActivity
+import androidx.appcompat.app.AppCompatDelegate
 import androidx.navigation.fragment.NavHostFragment
 import androidx.navigation.ui.setupWithNavController
 import com.google.android.material.bottomnavigation.BottomNavigationView
@@ -18,6 +19,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        applySavedTheme()
         applySavedLanguage()
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
@@ -127,5 +129,16 @@ class MainActivity : AppCompatActivity() {
 
         val sharedPreferences = context.getSharedPreferences("AppSettings", Context.MODE_PRIVATE)
         sharedPreferences.edit().putString("app_language", languageCode).apply()
+    }
+
+    private fun applySavedTheme() {
+        val sharedPreferences = getSharedPreferences("AppSettings", Context.MODE_PRIVATE)
+        val savedTheme = sharedPreferences.getString("app_theme", "light") ?: "light"
+
+        when (savedTheme) {
+            "light" -> AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO)
+            "dark" -> AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES)
+            else -> AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO)
+        }
     }
 }

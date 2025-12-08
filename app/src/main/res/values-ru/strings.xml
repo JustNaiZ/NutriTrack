@@ -109,6 +109,12 @@
     <string name="goal_maintain">Поддержание веса</string>
     <string name="goal_gain">Набор массы</string>
 
+    <!-- Theme Strings -->
+    <string name="theme">Тема</string>
+    <string name="light_theme">Светлая тема</string>
+    <string name="dark_theme">Тёмная тема</string>
+    <string name="apply_theme">Применить тему</string>
+
     <!-- Articles Fragment -->
     <string name="articles">Статьи</string>
     <string name="article_breakfast_title">Идеи полезных завтраков</string>

@@ -109,6 +109,12 @@
     <string name="goal_maintain">Weight maintenance</string>
     <string name="goal_gain">Weight gain</string>
 
+    <!-- Theme Strings -->
+    <string name="theme">Theme</string>
+    <string name="light_theme">Light Theme</string>
+    <string name="dark_theme">Dark Theme</string>
+    <string name="apply_theme">Apply Theme</string>
+
     <!-- Articles Fragment -->
     <string name="articles">Articles</string>
     <string name="article_breakfast_title">Healthy Breakfast Ideas</string>
